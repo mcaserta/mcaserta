@@ -14,9 +14,9 @@ radio as **IK0ZSN**.
 ### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Woe](https://mirkocaserta.com/words/woe/)
 - [Time and material](https://mirkocaserta.com/words/time-and-material/)
 - [Brick and mortar](https://mirkocaserta.com/words/brick-and-mortar/)
 - [Bluster](https://mirkocaserta.com/words/bluster/)
 - [Roguelike](https://mirkocaserta.com/words/roguelike/)
-- [Lurch](https://mirkocaserta.com/words/lurch/)
 <!-- BLOG-POST-LIST:END -->
