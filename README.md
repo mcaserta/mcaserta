@@ -14,9 +14,9 @@ radio as **IK0ZSN**.
 ### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Reduflación](https://mirkocaserta.com/words/reduflacion/)
 - [Basuraleza](https://mirkocaserta.com/words/basuraleza/)
 - [Harness](https://mirkocaserta.com/words/harness/)
 - [Invettiva](https://mirkocaserta.com/words/invettiva/)
 - [Patatús](https://mirkocaserta.com/words/patatus/)
-- [Doomer](https://mirkocaserta.com/words/doomer/)
 <!-- BLOG-POST-LIST:END -->
